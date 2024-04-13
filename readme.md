@@ -16,12 +16,10 @@ Crash course on LangChain for LLM Application Developement by [DeepLearning.AI](
 - [Lesson6: Agents](#)
 - [Conclusion](#)
 
-> All notebook examples are available in the [lab](./lab/) folder.
-
 
 ## Setup & Dependencies
 
-Setup & import your openai key  : 
+Setup & import your openai key: 
 
 - [OpenAI Key](https://platform.openai.com/account/api-keys)
 
@@ -46,6 +44,17 @@ def get_completion(prompt, model="gpt-3.5-turbo"):
     )
     return response.choices[0].message["content"]
 ```
+## Lab - Notebooks
+
+|Chapter|Exercises|
+|--|--|
+|[Lesson1: Models, Prompts and Parsers](./lab/L1-Model_prompt_parser.ipynb)|[![Open notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afondiel/LangChain-For-LLM-Application-Dev-DeepLearningAI/blob/main/lab/L1-Model_prompt_parser.ipynb)|
+|[Lesson2: Memory](./lab/L2-Memory.ipynb)|[![Open notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afondiel/LangChain-For-LLM-Application-Dev-DeepLearningAI/blob/main/lab/L2-Memory.ipynb)|
+|[Lesson3: Chains](./lab/L3-Chains.ipynb)|[![Open notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afondiel/LangChain-For-LLM-Application-Dev-DeepLearningAI/blob/main/lab/L3-Chains.ipynb)|
+|[Lesson4: Question & Answer](./lab/L4-QnA.ipynb)|[![Open notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afondiel/LangChain-For-LLM-Application-Dev-DeepLearningAI/blob/main/lab/L4-QnA.ipynb)|
+|[Lesson5: Evaluation](./lab/L5-Evaluation.ipynb)|[![Open notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afondiel/LangChain-For-LLM-Application-Dev-DeepLearningAI/blob/main/lab/L5-Evaluation.ipynb)|
+|[Lesson6: Agents](./lab/L6-Agents.ipynb)|[![Open notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afondiel/LangChain-For-LLM-Application-Dev-DeepLearningAI/blob/main/lab/L6-Agents.ipynb)|
+
 ## References
 
 Main Course : 
