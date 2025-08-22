@@ -7,14 +7,14 @@ Crash course on LangChain for LLM Application Developement by [DeepLearning.AI](
 
 ## Course Plan
 
-- [Lesson0: Introduction](#)
-- [Lesson1: Models, Prompts and Parsers](#)
-- [Lesson2: Memory](#)
-- [Lesson3: Chains](#)
-- [Lesson4: Question & Answer](#)
-- [Lesson5: Evaluation](#)
-- [Lesson6: Agents](#)
-- [Conclusion](#)
+- Lesson0: Introduction
+- Lesson1: Models, Prompts and Parsers
+- Lesson2: Memory
+- Lesson3: Chains
+- Lesson4: Question & Answer
+- Lesson5: Evaluation
+- Lesson6: Agents
+- Conclusion
 
 
 ## Setup & Dependencies
